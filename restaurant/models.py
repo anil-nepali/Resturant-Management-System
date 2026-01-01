@@ -21,7 +21,7 @@ class Food(models.Model):
 
 
 class Table(models.Model):
-    number = models.CharField(max_length=1)
+    number = models.CharField(max_length=10)
     capacity = models.IntegerField()
     available = models.BooleanField(default=False)
 
